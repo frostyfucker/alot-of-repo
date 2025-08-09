@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "name": "MyGuy",
+  "description": "a STT/TTS AR HUD utilizing Gemini w summary export option",
+  "prompt": ""
+}
